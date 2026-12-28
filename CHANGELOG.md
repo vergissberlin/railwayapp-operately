@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/vergissberlin/railwayapp-operately/compare/railwayapp-operately-v0.2.4...railwayapp-operately-v0.2.5) (2026-12-28)
+
+
+### Chores
+
+* **deps:** update operately/operately docker tag to v1.12.0 ([#16](https://github.com/vergissberlin/railwayapp-operately/issues/16)) ([3fb926a](https://github.com/vergissberlin/railwayapp-operately/commit/3fb926abfa64e3499567b3e896f2987adc1201f6))
+
 ## [0.2.4](https://github.com/vergissberlin/railwayapp-operately/compare/railwayapp-operately-v0.2.3...railwayapp-operately-v0.2.4) (2026-11-30)
 
 
